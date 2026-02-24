@@ -1,0 +1,1 @@
+{"name": "age-cli", "version": "0.1.0", "description": "CLI for age calculation", "bin": {"age": "./age.js"}, "main": "age.js", "scripts": {"start": "node age.js"}, "keywords": ["age", "birthday", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
